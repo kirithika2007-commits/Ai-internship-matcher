@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Internship Matcher</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>AI College Internship Opportunity Matcher</h1>
+
+        <p>Find internships based on your skills, interests and eligibility.</p>
+
+        <form id="internshipForm">
+
+            <label>Student Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label>Department</label>
+            <input type="text" id="department" placeholder="Enter your department" required>
+
+            <label>Skills</label>
+            <input type="text" id="skills" placeholder="Example: Python, SQL" required>
+
+            <label>Interests</label>
+            <input type="text" id="interests" placeholder="Example: AI, Data Science" required>
+
+            <label>Eligibility</label>
+            <input type="text" id="eligibility" placeholder="Example: BTech student" required>
+
+            <button type="submit">Find Internship</button>
+
+        </form>
+
+        <div id="results"></div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
